@@ -1,1 +1,46 @@
 /* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.darkmode-input:checked + div .darkmode-spinner{
+    transform: translateX(60px);
+    background-color: white;
+}
+
+.darkmode-input:checked + div{
+    background-color: #062A36;
+}
+
+@layer base{
+    h1{
+        @apply text-[50px];
+    }
+
+    h3{
+        @apply text-[30px];
+    }
+
+    body{
+        font-family: "Rubik", sans-serif;
+    }
+
+    .font-rubik {
+        font-family: "Rubik", sans-serif;
+      }
+    
+}
+
+@layer utilities{
+    .scroll-snap-mandatory{
+        scroll-snap-type: x mandatory;
+    }
+
+    .scroll-snap-always{
+        scroll-snap-stop: always;
+    }
+
+    .scroll-snap-start{
+        scroll-snap-align: start;
+    }
+}
+
